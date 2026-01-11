@@ -1,0 +1,26 @@
+Xây Dựng Mô Hình Học Sâu (Deep Learning) Phát Hiện Khối U Não Bằng Mạng Nơ-Ron Tích Chập (CNN) Trên Ảnh MRI Não Người.
+Neuro Tumor tên dự án:
+1. Nhận diện tumor / no tumor (binary classification)
+Thành phần	Gợi ý tên tiếng Anh
+Notebook	Brain_Tumor_Binary_Classification.ipynb
+Model file	brain_tumor_binary_cnn_model.h5 (Keras)
+hoặc brain_tumor_binary_cnn_model.pt (PyTorch)
+Dataset folder	Brain_MRI_Binary_Dataset
+Tên mô hình ngắn gọn (academic)	Brain Tumor Detection using CNN (Binary Classification)
+
+
+2. Phân loại nhiều loại u (glioma / meningioma / pituitary / no tumor)
+Thành phần	Gợi ý tên tiếng Anh
+Notebook	Brain_Tumor_MultiClass_Classification.ipynb
+Model file	brain_tumor_multiclass_cnn_model.h5 (hoặc .pt)
+Dataset folder	Brain_Tumor_MRI_MultiClass_Dataset
+Tên mô hình ngắn gọn (academic)	Multi-class Brain Tumor Classification using CNN on MRI Images
+
+3. Xác định vị trí khối u trong MRI Brain Tumor Segmentation
+Thành phần	Gợi ý tên tiếng Anh
+Notebook	Brain_Tumor_Segmentation_UNet.ipynb
+Model file	brain_tumor_segmentation_unet_model.h5 (hoặc .pt)
+Dataset folder	BraTS_Segmentation_Dataset
+Tên mô hình ngắn gọn (academic)	Brain Tumor Segmentation using U-Net Architecture
+
+

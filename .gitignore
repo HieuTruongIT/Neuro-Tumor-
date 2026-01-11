@@ -1,0 +1,6 @@
+# Ignore model and dataset directories
+model/
+dataset/
+
+# Ignore node_modules in client
+client/node_modules/
